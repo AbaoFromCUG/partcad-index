@@ -13,19 +13,19 @@ dependencies:
     type: git
     url: https://github.com/AbaoFromCUG/partcad-electronics-sbcs-raspberrypi.git
     track: main
-    revision: 7cad38bb7860893c2ffc4906626effa6929e2bcf
+    revision: 80e15141fc2f5f924104f49ee73b034eaf7b76ae
   radxa:
     desc: Radxa single-board computers
     type: git
     url: https://github.com/AbaoFromCUG/partcad-electronics-sbcs-radxa.git
     track: main
-    revision: f4586d044c9260d63d45f5a1c77da8116a9e04e9
+    revision: 42698026bc6adc0a5a9acb939c664f44da8ae687
   orangepi:
     desc: Orange Pi single-board computers
     type: git
     url: https://github.com/AbaoFromCUG/partcad-electronics-sbcs-orangepi.git
     track: main
-    revision: 23d074c15035d69a147ae8687447e6293d37a723
+    revision: 8c7999d9cfb3f697406c833876b4bf6841f82d2e
   arduino:
     desc: Arduino
     type: git
