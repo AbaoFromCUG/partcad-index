@@ -12,9 +12,9 @@ dependencies:
   bosl2:
     desc: Parametric BOSL2 shapes, gears, threading and hardware (Belfry OpenSCAD Library v2)
     type: git
-    url: https://github.com/partcad/partcad-bosl2/
+    url: https://github.com/AbaoFromCUG/partcad-bosl2.git
     track: main
-    revision: fdba57672e2bff7434386fa78428e13062ce4d46
+    revision: 89c561e278e858e993967da110965c0c96eabdcc
   m:
     desc: Standard M* interfaces
     type: git
